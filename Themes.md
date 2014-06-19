@@ -24,3 +24,7 @@ The original author's site can be found here: [http://www.thyu.org/www/](http://
 
 The author's sites can be found here: [http://ivanbarcia.eu/edictum.php](http://ivanbarcia.eu/edictum.php), 
 This is the simplest theme and is catered more towards editorial content. It is also responsive.
+
+## [File & Folder structure](Theme-File-Structure)
+
+Describes the file & folder structure of Articulate themes
