@@ -2,7 +2,7 @@ Articulate is installed with 5 themes, each of which has a different level of fu
 
 ### Shazwazza
 
-This theme is the one I've been using for my own blog http://shazwazza.com for years, it was originally modified from a BlogEngine.net theme. It has been slightly updated since then but it is still outdated, it is not responsive but it currently contains the most functionality of any theme. 
+This theme is the one I've been using for my own blog http://shazwazza.com for years, it was originally modified from a BlogEngine.net theme. It has been updated with new styles & fonts and is now responsive (based on [ResponsiveBp](http://responsivebp.com/)). This theme contains the most features of all other themes shipped with Articulate.
 
 ### VAPOR
 
