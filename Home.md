@@ -11,3 +11,7 @@ Describes how to use, modify and create Articulate themes
 ### [Creating a blog post](Creating-a-blog-post)
 
 Describes the various ways of creating a blog post
+
+### [Comments](Comments)
+
+Describes how to enable and setup comments for your blog posts
