@@ -1,7 +1,11 @@
+## [Installed themes](Installed-Themes)
+
+Info about all of the themes that come out of the box with Articulate
+
 ## [File & Folder structure](Theme-File-Structure)
 
 Describes the file & folder structure of Articulate themes
 
-## [Installed themes](Installed-Themes)
+## [Creating a theme](Creating-a-theme)
 
-Info about all of the themes that come out of the box with Articulate
+Info about how to create a theme
