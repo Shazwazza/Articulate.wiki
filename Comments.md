@@ -14,3 +14,7 @@ If you do not want to use Disqus and instead want to use Google+ or Facebook the
     }
 
 Depending on if you want Google+ or Facebook, just swap out the term "CommentsDisqus" with either "CommentsFacebook" or "CommentsGooglePlus"
+
+## Importing comments
+
+If you are using Disqus and are importing to Articulate from a BlogMl source, there's an option on the Articulate BlogMl importer to allow you to Export Disqus Xml comments. If you select this option, you will be provided a link after the BlogMl has been imported. You can then download the Disqus Xml comments and use that file to import them into your Disqus account.
