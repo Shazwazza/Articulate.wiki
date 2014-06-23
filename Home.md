@@ -8,6 +8,6 @@ Describes how to install Articulate in Umbraco, either as an Umbraco package or 
 
 Describes how to use, modify and create Articulate themes
 
-### [Creating a blog post](Create-Post)
+### [Creating a blog post](Creating-a-blog-post)
 
 Describes the various ways of creating a blog post
