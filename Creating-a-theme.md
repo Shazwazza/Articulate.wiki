@@ -55,3 +55,59 @@ These are the properties of ListModel:
 These are the properties of ListModel:
 
 	PostTagCollection Tags {get;}
+
+## Working with partials
+
+Themes generally use partial views quite a lot and when rendering a partial view from a theme you need to use a special helper method to do this so that MVC knows where to look for the view:
+
+	@Html.ThemedPartial(Model, "CommentsDisqus")
+
+And like the normal HtmlHelper.Partial method, this method will accept all of the other overloads too.
+
+## Helper methods
+
+Articulate comes bundles with all sorts of handy helper methods
+
+### Html Helpers
+
+	//Handy method to manage loading, bundling & minifying assets:
+	
+	HtmlHelper RequiresThemedCss(this HtmlHelper html, IMasterModel model, string filePath)
+	HtmlHelper RequiresThemedJs(this HtmlHelper html, IMasterModel model, string filePath)
+	HtmlHelper RequiresThemedCssFolder(this HtmlHelper html, IMasterModel model)
+	HtmlHelper RequiresThemedJsFolder(this HtmlHelper html, IMasterModel model)
+	
+	//Misc Articulate methods
+	
+	IHtmlString RssFeed(this HtmlHelper html, IMasterModel model)
+	IHtmlString AdvertiseWeblogApi(this HtmlHelper html, IMasterModel model)
+	IHtmlString GoogleAnalyticsTracking(this HtmlHelper html, IMasterModel model)	
+	
+	//Used to render partial views in theme folders
+	
+	IHtmlString ThemedPartial(this HtmlHelper html, IMasterModel model, string partialName, object viewModel, ViewDataDictionary viewData = null)
+	IHtmlString ThemedPartial(this HtmlHelper html, IMasterModel model, string partialName, ViewDataDictionary viewData = null)
+	
+	//Handy tag methods
+	
+	IHtmlString TagCloud(this HtmlHelper html, PostTagCollection model, decimal maxWeight, int maxResults)
+	HelperResult ListTags(this HtmlHelper html, PostModel model, Func<string, HelperResult> tagLink, string delimiter = ", ")
+	HelperResult ListCategories(this HtmlHelper html, PostModel model, Func<string, HelperResult> tagLink, string delimiter = ", ")
+	
+	//Misc markup methods
+	
+	HelperResult Table<T>(this HtmlHelper html, IEnumerable<T> collection, string[] headers, string[] cssClasses, params Func<T, HelperResult>[] cellTemplates) where T : class
+
+### Url Helpers
+
+These methods can be used to generate URLs for use in your views:
+
+	string ThemedAsset(this UrlHelper url, IMasterModel model, string relativeAssetPath)
+	string ArticulateRssUrl(this UrlHelper url, IMasterModel model)
+	string ArticulateTagRssUrl(this UrlHelper url, PostsByTagModel model)
+	string ArticulateSearchUrl(this UrlHelper url, IMasterModel model)
+	string ArticulateRootUrl(this UrlHelper url, IMasterModel model)
+	string ArticulateCategoriesUrl(this UrlHelper url, IMasterModel model)
+	string ArticulateTagsUrl(this UrlHelper url, IMasterModel model)
+	string ArticulateTagUrl(this UrlHelper url, IMasterModel model, string tag)
+	string ArticulateCategoryUrl(this UrlHelper url, IMasterModel model, string category)
