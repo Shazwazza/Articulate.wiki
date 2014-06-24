@@ -15,3 +15,7 @@ Describes the various ways of creating a blog post
 ### [Comments](Comments)
 
 Describes how to enable and setup comments for your blog posts
+
+### [Importing](Importing)
+
+Describes how to import blog posts from another BlogMl source
