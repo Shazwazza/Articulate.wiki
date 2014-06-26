@@ -1,5 +1,9 @@
 ## Welcome to the Articulate wiki!
 
+### [Features](https://github.com/Shandem/Articulate)
+
+Lists the features of Articulate
+
 ### [Installation](Installation)
 
 Describes how to install Articulate in Umbraco, either as an Umbraco package or a Nuget package in Visual Studio.
