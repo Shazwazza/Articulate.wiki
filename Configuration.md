@@ -22,3 +22,9 @@ True/false (default is true). If the Excerpt field is empty, this will be auto g
 #### generateExcerpt
 
 This is the method that creates the excerpt if autoGenerateExcerpt is true and the excerpt field is empty. The default method will: strip the html, decode any html markup, strip blank/new lines, truncate at words with a length of 200 chars.
+
+## Reading options
+
+The options specified can be accessed by:
+
+     UmbracoConfig.For.ArticulateOptions()
