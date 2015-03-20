@@ -23,3 +23,7 @@ Describes how to enable and setup comments for your blog posts
 ### [Importing](Importing)
 
 Describes how to import blog posts from another BlogMl source
+
+### [Configuration](Configuration)
+
+Describes how to configure various Articulate options during application startup
