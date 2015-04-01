@@ -22,4 +22,9 @@ And this will ensure that the image paths are now correct.
 
 The last option: Export Disqus Xml is used if you want to import the comments from the BlogMl into your Disqus account. If you select this checkbox you will be presented with a link to download the XML to use to import comments to your Disqus account with the correct (new) blog post IDs.
 
+## Sample BlogMl files
 
+Some people have been asking to see some sample BlogMl files as a reference, so here are 2 different samples:
+
+* [Sample1](BlogMLSample1.xml)
+* [Sample2](BlogMLSample2.xml)
