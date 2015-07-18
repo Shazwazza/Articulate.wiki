@@ -23,6 +23,14 @@ True/false (default is true). If the Excerpt field is empty, this will be auto g
 
 This is the method that creates the excerpt if autoGenerateExcerpt is true and the excerpt field is empty. The default method will: strip the html, decode any html markup, strip blank/new lines, truncate at words with a length of 200 chars.
 
+### RssFeedGenerator
+
+Controls how the RSS feeds are generated. This allows you to customize the RSS feed output.
+
+This option cannot be set via constructor parameters. Instead you can create your own Rss feed generator class that inherits from the `Articulate.Syndication.RssFeedGenerator` class and override any methods you need in order to customize the feed output. Alternatively you can implement the entire RSS feed generation manually by creating a class that implements `Articulate.Syndication.IRssFeedGenerator`. 
+
+Then you can create your own options class that inherits from `Articulate.Options.ArticulateOptions`, override the `GetRssFeedGenerator` method and return your custom implementation.
+
 ## Reading options
 
 The options specified can be accessed by:
