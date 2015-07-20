@@ -7,7 +7,8 @@ During application startup you can configure various options for Articulate. Thi
             ArticulateOptions.Setup(
                 new ArticulateOptions(
                     autoGenerateExcerpt: true,
-                    generateExcerpt: s => s.TruncateAtWord(150)));
+                    generateExcerpt: s => s.TruncateAtWord(150),
+                    weblogOptions: new MetaWeblogOptions()));
         }
     }
 
@@ -22,6 +23,14 @@ True/false (default is true). If the Excerpt field is empty, this will be auto g
 #### generateExcerpt
 
 This is the method that creates the excerpt if autoGenerateExcerpt is true and the excerpt field is empty. The default method will: strip the html, decode any html markup, strip blank/new lines, truncate at words with a length of 200 chars.
+
+#### weblogOptions
+
+Options used to configure how the Metaweblog API handles posted data (i.e. from Windows Live Writer). The options available are:
+
+##### ExtractFirstImageAsProperty
+
+This is enabled by default and will extract the source path of an image found in the blog post content and set it as the source value for the 'postImage' property of the Umbraco blog post content item. 
 
 #### RssFeedGenerator
 
