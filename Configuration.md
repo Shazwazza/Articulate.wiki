@@ -7,8 +7,7 @@ During application startup you can configure various options for Articulate. Thi
             ArticulateOptions.Setup(
                 new ArticulateOptions(
                     autoGenerateExcerpt: true,
-                    generateExcerpt: s => s.TruncateAtWord(150),
-                    weblogOptions: new MetaWeblogOptions()));
+                    generateExcerpt: s => s.TruncateAtWord(150)));
         }
     }
 
