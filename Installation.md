@@ -1,4 +1,4 @@
-#Installation
+# Installation
 
 ## Umbraco back office
 
@@ -14,4 +14,12 @@ If for some reason the Authors or Archive nodes are not set to "List Views", you
 
 ## Nuget 
 
-Coming soon...
+You can install Articulate via [Nuget](https://www.nuget.org/packages/Articulate)
+
+```
+PM> Install-Package Articulate
+```
+
+Since Nuget cannot install Umbraco data, you'll need to use the Articulate dashboard to create the default Articulate document types, data types and content structure. ![](https://user-images.githubusercontent.com/1742685/30466970-c0758c22-9a24-11e7-9f31-21b9ade46ceb.png)
+
+In fact this dashboard can be used to upgrade installations too and will put all the schema elements in sync like data types, document types, etc… with the latest release
