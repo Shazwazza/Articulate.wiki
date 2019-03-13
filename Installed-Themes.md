@@ -4,7 +4,7 @@ If your Disqus short name is entered into the CMS then Disqus comments will be e
 
 All themes are responsive.
 
-### Feature comparison
+### Feature comparison (version 4.x and above)
 
 | Theme         | Archive page | Tag Cloud | Search      | Everything else |
 | ------------- |:------------:|:---------:|:-----------:|:---------------:|
