@@ -1,4 +1,4 @@
-The easiest way to create a theme is to choose an existing theme with the feature set that you require and copy/paste it's folder. Then to name your theme, just name the copied folder with the theme name of your choice.
+The easiest way to create a theme is to choose an existing theme with the feature set that you require and copy/paste its folder. Then to name your theme, just name the copied folder with the theme name of your choice.
 
 ## Working with models
 
@@ -52,7 +52,7 @@ These are the properties of ListModel:
 
 ### TagListModel
 
-These are the properties of ListModel:
+These are the properties of TagListModel:
 
 	PostTagCollection Tags {get;}
 
@@ -66,7 +66,7 @@ And like the normal HtmlHelper.Partial method, this method will accept all of th
 
 ## Helper methods
 
-Articulate comes bundles with all sorts of handy helper methods
+Articulate comes bundled with all sorts of handy helper methods.
 
 ### Html Helpers
 
@@ -98,7 +98,7 @@ Articulate comes bundles with all sorts of handy helper methods
 	
 	HelperResult Table<T>(this HtmlHelper html, IEnumerable<T> collection, string[] headers, string[] cssClasses, params Func<T, HelperResult>[] cellTemplates) where T : class
 
-### Url Helpers
+### URL Helpers
 
 These methods can be used to generate URLs for use in your views:
 
